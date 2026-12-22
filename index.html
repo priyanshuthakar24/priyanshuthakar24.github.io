@@ -202,7 +202,7 @@ var CONTENT = {
   impact: [
     { value: "50+", label: "production ERP servers managed as the sole DevOps engineer" },
     { value: "40+", label: "client projects across production, UAT and other environments" },
-    { value: "2,500", label: "Odoo Enterprise users on infrastructure I designed" },
+    { value: "2,500", label: "Odoo Enterprise users at Metropolis Healthcare on infrastructure I designed" },
     { value: "500K", label: "API requests a day handled on AWS" },
     { value: "3 min", label: "per production release, down from 20 minutes" }
   ],
@@ -232,7 +232,7 @@ var CONTENT = {
         "Kept 50+ production ERP servers across 40+ client projects running as the sole DevOps engineer, by owning production, UAT and other environments end to end.",
         "Put 50+ production servers on one consistent, reversible release process, cutting releases from 20 to 3 minutes, by building GitHub Actions CI/CD pipelines for Odoo and ERPNext with production rollback.",
         "Standardized every new Odoo and ERPNext deployment and kept legacy Odoo versions supported by containerizing them with Docker.",
-        "Supported 2,500 Odoo Enterprise users and 500,000 API requests a day by designing high-availability AWS infrastructure with OCA queue_job and read and write PostgreSQL replicas.",
+        "Supported 2,500 Odoo Enterprise users and 500,000 API requests a day for Metropolis Healthcare, a national diagnostic laboratory chain, by designing high-availability AWS infrastructure with OCA queue_job and read and write PostgreSQL replicas.",
         "Moved dev, demo and SaaS workloads onto 4 in-house bare-metal servers, saving about $250 a month in cloud costs, by setting up Proxmox virtualization.",
         "Gave the team real-time visibility into Odoo servers, with alerts sent to Discord, by building monitoring and logging with Grafana, Prometheus, Loki, Promtail and Node Exporter.",
         "Connected 80 employees on a secure, segmented network during the office relocation by designing Sophos firewall, VPN, DHCP, routing and VLANs, and run onboarding, offboarding and IT support as the sole system administrator."
@@ -248,7 +248,7 @@ var CONTENT = {
      tools = skills used (same names as above). link = write-up, diagram, screenshot or public repo. */
   projects: [
     { name: "Automated ERP demo provisioning", desc: "Took manual work out of ERP demos by building a full-stack self-service platform that provisions a Docker-based Odoo or ERPNext instance from a prospect's details, emails their access, and removes the instance after seven days.", result: "50+ demos served, auto-cleanup after 7 days", tools: ["Docker", "Odoo", "ERPNext"], link: "" },
-    { name: "Odoo Enterprise on AWS", desc: "Served a large Odoo Enterprise rollout by designing high-availability AWS infrastructure with OCA queue_job for background jobs and separate read and write PostgreSQL replicas.", result: "2,500 users and 500,000 API requests a day", tools: ["AWS EC2", "Odoo", "PostgreSQL", "OCA queue_job"], link: "" },
+    { name: "Metropolis Healthcare: Odoo Enterprise on AWS", desc: "Served Metropolis Healthcare's Odoo Enterprise rollout across its diagnostic laboratory network by designing high-availability AWS infrastructure with OCA queue_job for background jobs and separate read and write PostgreSQL replicas.", result: "2,500 users and 500,000 API requests a day", tools: ["AWS EC2", "Odoo", "PostgreSQL", "OCA queue_job"], link: "" },
     { name: "ERP deployment and CI/CD", desc: "Made releases consistent and reversible by standardizing Odoo and ERPNext on Docker, containerizing legacy Odoo versions and building GitHub Actions pipelines with production rollback.", result: "Releases cut from 20 to 3 minutes on 50+ servers", tools: ["GitHub Actions", "Docker", "Odoo", "ERPNext"], link: "" },
     { name: "Proxmox virtualization", desc: "Moved the dev team's machines, demo environments and an Odoo SaaS platform onto in-house hardware by building Proxmox virtualization across four bare-metal servers.", result: "3 workloads on 4 shared servers", tools: ["Proxmox", "Linux", "Odoo"], link: "" },
     { name: "ERP monitoring and logging", desc: "Gave the team real-time visibility into Odoo servers by building a stack for server metrics, live log streaming and alerts sent to Discord.", result: "Real-time alerts straight to Discord", tools: ["Grafana", "Prometheus", "Loki", "Promtail", "Node Exporter", "Discord"], link: "" },
